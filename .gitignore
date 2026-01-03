@@ -1,0 +1,12 @@
+.vscode/
+analysis_artifacts/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+.idea/
+*.log
+*.tmp
+supportingLogs (1) (1).zip
+
