@@ -9,7 +9,7 @@ LLM_TEXT_TEMPERATURE = 0.1
 
 # Vision model (image-to-text for clip/frame descriptions)
 VISION_MODEL = "llama3.2-vision"
-VISION_TEMPERATURE = 0.3
+VISION_TEMPERATURE = 0.1
 
 # Video processing
 CLIP_LENGTH_SECONDS = 15.0

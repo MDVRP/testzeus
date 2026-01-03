@@ -90,24 +90,6 @@ def main():
 			max_workers=min(4, max(1, os.cpu_count() or 2)),
 			ollama=ollama,
 		)
-		# st.markdown("### Alignment Results")
-		# # Show per-step outcomes
-		# for a in result.alignments:
-		# 	with st.container(border=True):
-		# 		st.write(f"Step {a.step.index}: {a.step.description}")
-		# 		if a.step.claimed_action:
-		# 			st.caption(f"Claimed: {a.step.claimed_action}")
-		# 		if a.step.claimed_status:
-		# 			st.caption(f"Log Status: {a.step.claimed_status}")
-		# 		if a.video.found_in_video:
-		# 			st.success(f"Evidence found at ~{a.video.first_detected_ts:.2f}s")
-		# 			if a.video.clip_path and os.path.exists(a.video.clip_path):
-		# 				with open(a.video.clip_path, "rb") as vf:
-		# 					st.video(vf.read())
-		# 		else:
-		# 			st.warning("No visible evidence detected in the video for this action.")
-
-		# Build concise summary table: Description | Result | Notes
 		def _fmt_ts(ts: Optional[float]) -> str:
 			if ts is None:
 				return ""
@@ -185,9 +167,6 @@ def main():
 		else:
 			st.success("No claimed actions missing from video evidence.")
 
-		# Per request: do not display "Actions visible in video but not claimed in logs (heuristic)"
-
-		# Cleanup: remove analysis_artifacts for this run after analysis is done
 		try:
 			if os.path.isdir(output_dir):
 				shutil.rmtree(output_dir)

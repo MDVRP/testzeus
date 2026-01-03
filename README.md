@@ -90,10 +90,9 @@ PYTHONPATH="$(pwd)" streamlit run main.py
 - The final label for a clip is derived from the last sampled frame (contextual refinement across frames).
 - Steps are matched to labeled clips via LLM-derived keywords; deviations are flagged if no evidence is found.
 
-## Video Walkthrough (Placeholder)
-Add a link or embed here after recording the demo.
+## Video Walkthrough 
+Demo : demo_video/Analysis_Agent.mp4
 
-## Final Report (Placeholder)
-Summarize findings, deviations, and any performance/accuracy notes from sample runs.
-
+## Final Report 
+![Final Report](demo_video/final_analysis.jpeg)
 
